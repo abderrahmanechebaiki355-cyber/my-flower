@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>For Batoul 🌸 | Congratulations on your Baccalaureate</title>
+  
+  <!-- Premium Fonts for English Calligraphy and Modern Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Alex+Brush&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Futuristic Matte Background Canvas for Falling Petals & Particle Effects -->
+  <canvas id="petal-canvas"></canvas>
+
+  <!-- Interactive Custom Cursor Trail -->
+  <div id="custom-cursor" class="custom-cursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+  </div>
+
+  <!-- Romantic Jazz Audio Element -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="https://www.lelioluttazzi.it/wp-content/uploads/BraniMp3/6romanticismo.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Main UI Wrapper -->
+  <div class="app-container">
+    
+    <!-- Top Navigation Header -->
+    <header class="header-nav">
+      <div class="nav-brand">Batoul 🌸</div>
+      <div class="nav-controls">
+        <button class="audio-toggle-btn" id="audio-btn" aria-label="Toggle Music">
+          <div class="sound-wave">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+          <span class="audio-text" id="audio-status">Play Music</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Content Sections -->
+    <main>
+      
+      <!-- 1. Hero Section -->
+      <section class="section hero-section" id="hero">
+        <div class="hero-bg-shapes">
+          <div class="matte-circle circle-1"></div>
+          <div class="matte-circle circle-2"></div>
+        </div>
+        <div class="hero-content">
+          <span class="hero-tag animate-fade-in">For Batoul 🌸</span>
+          <h1 class="hero-title animate-slide-up">Congratulations on your Baccalaureate</h1>
+          <p class="hero-subtitle animate-slide-up">"Today is the beginning of a beautiful future. Your first step towards boundless horizons."</p>
+          
+          <button class="cta-button" id="start-btn">
+            <span>Begin Our Story</span>
+            <svg class="arrow-icon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. Interactive Garden Section -->
+      <section class="section garden-section" id="garden">
+        <div class="section-header">
+          <h2 class="section-title">The Interactive Garden</h2>
+          <p class="section-desc">Interact with the flowers to read the whispers of my heart and celebrate your success.</p>
+        </div>
+
+        <div class="flowers-grid" id="flowers-grid">
+          <!-- Flower 1 -->
+          <div class="flower-card" data-note="Every success you achieve makes me even more proud of you, filling my heart with admiration for your beautiful ambition.">
+            <div class="flower-svg-container">
+              <!-- Custom Matte SVG Rose -->
+              <svg viewBox="0 0 100 150" class="svg-flower">
+                <path class="flower-stem" d="M50,70 Q48,110 50,140" stroke="#1E2A44" stroke-width="2.5" fill="none"/>
+                <path class="flower-leaf leaf-left" d="M50,100 Q30,95 40,85 Q48,90 50,100" fill="#1E2A44" opacity="0.8"/>
+                <path class="flower-leaf leaf-right" d="M50,115 Q70,110 60,100 Q52,105 50,115" fill="#1E2A44" opacity="0.8"/>
+                <g class="flower-head">
+                  <circle cx="50" cy="70" r="16" fill="#DFA5B5"/>
+                  <path d="M50,54 Q38,58 38,70 Q38,82 50,86 Q62,82 62,70 Q62,58 50,54 Z" fill="#F7C8D8"/>
+                  <path d="M50,60 Q44,63 44,70 Q44,77 50,80 Q56,77 56,70 Q56,63 50,60 Z" fill="#DFA5B5"/>
+                  <circle cx="50" cy="70" r="4" fill="#1E2A44" opacity="0.7"/>
+                </g>
+              </svg>
+            </div>
+            <span class="flower-label">Flower of Pride</span>
+          </div>
+
+          <!-- Flower 2 -->
+          <div class="flower-card" data-note="You continue to inspire me every single day. Your determination and hard work are the secret to your brilliance.">
+            <div class="flower-svg-container">
+              <!-- Custom Matte SVG Tulip -->
+              <svg viewBox="0 0 100 150" class="svg-flower">
+                <path class="flower-stem" d="M50,70 Q52,110 50,140" stroke="#1E2A44" stroke-width="2.5" fill="none"/>
+                <path class="flower-leaf leaf-right" d="M50,105 Q68,95 58,85 Q52,95 50,105" fill="#1E2A44" opacity="0.8"/>
+                <g class="flower-head">
+                  <path d="M50,75 C34,75 32,50 42,50 C48,50 50,60 50,60 C50,60 52,50 58,50 C68,50 66,75 50,75 Z" fill="#F7C8D8"/>
+                  <path d="M50,75 C40,75 38,58 46,58 C50,58 50,65 50,65 C50,65 50,58 54,58 C62,58 60,75 50,75 Z" fill="#DFA5B5"/>
+                </g>
+              </svg>
+            </div>
+            <span class="flower-label">Flower of Inspiration</span>
+          </div>
+
+          <!-- Flower 3 -->
+          <div class="flower-card" data-note="This success is only the beginning of your extraordinary journey to the top, and I am here to accompany you every step of the way.">
+            <div class="flower-svg-container">
+              <!-- Custom Matte SVG Lily -->
+              <svg viewBox="0 0 100 150" class="svg-flower">
+                <path class="flower-stem" d="M50,70 Q45,105 50,140" stroke="#1E2A44" stroke-width="2.5" fill="none"/>
+                <path class="flower-leaf leaf-left" d="M50,95 Q25,95 35,80 Q45,85 50,95" fill="#1E2A44" opacity="0.8"/>
+                <g class="flower-head">
+                  <path d="M50,70 L35,50 C45,45 50,62 50,62 C50,62 55,45 65,50 L50,70 Z" fill="#DFA5B5"/>
+                  <path d="M50,70 L42,40 C48,42 50,58 50,58 C50,58 52,42 58,40 L50,70 Z" fill="#F7C8D8"/>
+                  <circle cx="50" cy="62" r="5" fill="#1E2A44" opacity="0.7"/>
+                </g>
+              </svg>
+            </div>
+            <span class="flower-label">Flower of Hope</span>
+          </div>
+
+          <!-- Flower 4 -->
+          <div class="flower-card" data-note="May you always remain my champion, reader, and love. The world brightens with your smile whenever you succeed.">
+            <div class="flower-svg-container">
+              <!-- Custom Matte SVG Daisy -->
+              <svg viewBox="0 0 100 150" class="svg-flower">
+                <path class="flower-stem" d="M50,70 Q50,110 50,140" stroke="#1E2A44" stroke-width="2.5" fill="none"/>
+                <path class="flower-leaf leaf-left" d="M50,110 Q32,105 40,95 Q48,100 50,110" fill="#1E2A44" opacity="0.8"/>
+                <path class="flower-leaf leaf-right" d="M50,90 Q68,85 60,75 Q52,80 50,90" fill="#1E2A44" opacity="0.8"/>
+                <g class="flower-head">
+                  <circle cx="50" cy="70" r="8" fill="#1E2A44"/>
+                  <!-- Petals -->
+                  <ellipse cx="50" cy="50" rx="6" ry="12" fill="#F7C8D8"/>
+                  <ellipse cx="50" cy="90" rx="6" ry="12" fill="#F7C8D8"/>
+                  <ellipse cx="30" cy="70" rx="12" rx="6" ry="12" fill="#F7C8D8" transform="rotate(90 30 70)"/>
+                  <ellipse cx="70" cy="70" rx="12" rx="6" ry="12" fill="#F7C8D8" transform="rotate(90 70 70)"/>
+                  <ellipse cx="50" cy="70" rx="6" ry="12" fill="#DFA5B5" transform="rotate(45 50 70)"/>
+                  <ellipse cx="50" cy="70" rx="6" ry="12" fill="#DFA5B5" transform="rotate(-45 50 70)"/>
+                  <circle cx="50" cy="70" r="7" fill="#F8F8F6"/>
+                </g>
+              </svg>
+            </div>
+            <span class="flower-label">Flower of Future</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Love Letters Section -->
+      <section class="section letters-section" id="letters">
+        <div class="section-header">
+          <h2 class="section-title">Letters from the Heart</h2>
+          <p class="section-desc">Tap on the floating envelopes to discover the romantic words hidden within my heart.</p>
+        </div>
+
+        <div class="envelopes-container">
+          <!-- Envelope 1 -->
+          <div class="envelope-wrapper" data-letter-id="1">
+            <div class="envelope">
+              <div class="envelope-flap"></div>
+              <div class="envelope-paper">
+                <p>Every achievement of yours makes me love you even more.</p>
+              </div>
+              <div class="envelope-front">
+                <span class="heart-seal">❤</span>
+              </div>
+            </div>
+            <span class="envelope-title">Letter of Pride</span>
+          </div>
+
+          <!-- Envelope 2 -->
+          <div class="envelope-wrapper" data-letter-id="2">
+            <div class="envelope">
+              <div class="envelope-flap"></div>
+              <div class="envelope-paper">
+                <p>You continue to inspire me every day.</p>
+              </div>
+              <div class="envelope-front">
+                <span class="heart-seal">❤</span>
+              </div>
+            </div>
+            <span class="envelope-title">Letter of Inspiration</span>
+          </div>
+
+          <!-- Envelope 3 -->
+          <div class="envelope-wrapper" data-letter-id="3">
+            <div class="envelope">
+              <div class="envelope-flap"></div>
+              <div class="envelope-paper">
+                <p>I'm incredibly proud of everything you've accomplished.</p>
+              </div>
+              <div class="envelope-front">
+                <span class="heart-seal">❤</span>
+              </div>
+            </div>
+            <span class="envelope-title">Letter of Support</span>
+          </div>
+
+          <!-- Envelope 4 -->
+          <div class="envelope-wrapper" data-letter-id="4">
+            <div class="envelope">
+              <div class="envelope-flap"></div>
+              <div class="envelope-paper">
+                <p>May every dream you have become your reality.</p>
+              </div>
+              <div class="envelope-front">
+                <span class="heart-seal">❤</span>
+              </div>
+            </div>
+            <span class="envelope-title">Letter of Wishes</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Journey Timeline Section -->
+      <section class="section timeline-section" id="timeline">
+        <div class="section-header">
+          <h2 class="section-title">Steps of Success</h2>
+          <p class="section-desc">A short journey tracking how dreams grew and blossomed into reality.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <!-- Milestone 1 -->
+          <div class="timeline-item" id="item-dreams">
+            <div class="timeline-dot">🌱</div>
+            <div class="timeline-content card">
+              <h3 class="milestone-title">Dreams</h3>
+              <p class="milestone-text">It all started with a small dream, a sincere desire to excel, and a confident look towards the future filling your beautiful eyes with hope.</p>
+            </div>
+          </div>
+
+          <!-- Milestone 2 -->
+          <div class="timeline-item" id="item-hardwork">
+            <div class="timeline-dot">📚</div>
+            <div class="timeline-content card">
+              <h3 class="milestone-title">Hard Work</h3>
+              <p class="milestone-text">Hours of studying, dedication, and perseverance, overcoming every challenge with a smile and unyielding determination.</p>
+            </div>
+          </div>
+
+          <!-- Milestone 3 -->
+          <div class="timeline-item" id="item-bac">
+            <div class="timeline-dot">🎓</div>
+            <div class="timeline-content card">
+              <h3 class="milestone-title">Baccalaureate</h3>
+              <p class="milestone-text">The moment of harvesting the fruits! Your efforts were crowned with success, earning your Baccalaureate degree with distinction.</p>
+            </div>
+          </div>
+
+          <!-- Milestone 4 -->
+          <div class="timeline-item" id="item-story">
+            <div class="timeline-dot">❤️</div>
+            <div class="timeline-content card">
+              <h3 class="milestone-title">Our Story</h3>
+              <p class="milestone-text">Our story witnessed every moment of struggle and joy, deepening our feelings with every step of success you achieved.</p>
+            </div>
+          </div>
+
+          <!-- Milestone 5 -->
+          <div class="timeline-item" id="item-future">
+            <div class="timeline-dot">✨</div>
+            <div class="timeline-content card">
+              <h3 class="milestone-title">Our Future Together</h3>
+              <p class="milestone-text">The start of a bright new chapter. Limitless horizons await you, and dreams we will build and achieve hand-in-hand with love.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Final Blossom Tree Section -->
+      <section class="section final-section" id="final">
+        <div class="final-content card">
+          <div class="blossom-tree-container">
+            <!-- Elegant SVG Blossom Tree with falling petals -->
+            <svg viewBox="0 0 200 200" class="svg-tree" id="blossom-tree">
+              <!-- Trunk -->
+              <path d="M100,180 Q98,150 95,130 Q92,110 85,95 Q80,85 70,80 M95,130 Q105,115 115,100 Q125,90 135,85 M100,180 Q103,150 105,135 Q108,120 110,110" stroke="#1E2A44" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+              <!-- Branches -->
+              <path d="M85,95 Q75,90 60,95 M115,100 Q128,95 140,105 M95,115 Q90,105 80,108" stroke="#1E2A44" stroke-width="3" stroke-linecap="round" fill="none"/>
+              <!-- Blossom Foliage (Matte pink/rose circles) -->
+              <circle cx="65" cy="85" r="18" fill="#F7C8D8" opacity="0.85"/>
+              <circle cx="135" cy="90" r="22" fill="#DFA5B5" opacity="0.85"/>
+              <circle cx="100" cy="80" r="25" fill="#F7C8D8" opacity="0.9"/>
+              <circle cx="80" cy="70" r="20" fill="#DFA5B5" opacity="0.85"/>
+              <circle cx="115" cy="75" r="20" fill="#F7C8D8" opacity="0.85"/>
+              <circle cx="95" cy="60" r="15" fill="#F8F8F6" opacity="0.75"/>
+              <!-- Small blossom detailing -->
+              <circle cx="60" cy="80" r="4" fill="#F8F8F6"/>
+              <circle cx="70" cy="90" r="3" fill="#1E2A44"/>
+              <circle cx="130" cy="85" r="5" fill="#F8F8F6"/>
+              <circle cx="140" cy="95" r="4" fill="#1E2A44"/>
+              <circle cx="100" cy="75" r="5" fill="#DFA5B5"/>
+              <circle cx="105" cy="70" r="4" fill="#F8F8F6"/>
+            </svg>
+          </div>
+          
+          <h2 class="final-title">Forever Proud of You, Batoul ❤️</h2>
+          <p class="final-subtitle">"This is only the first chapter of your incredible journey, and I will always be here to witness every summit you reach."</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bar">
+      <div>Made with love for Batoul 🌸</div>
+      <div class="footer-date">July 1, 2026</div>
+    </footer>
+
+  </div>
+
+  <!-- Secret Garden Overlay (Unlocked via clicking 4 flowers) -->
+  <div class="secret-garden-overlay" id="secret-garden">
+    <div class="secret-garden-content card">
+      <button class="close-garden-btn" id="close-garden-btn" aria-label="Close">✕</button>
+      <span class="garden-sparkle">✨🌸✨</span>
+      <h2 class="garden-title">Batoul's Secret Garden</h2>
+      <p class="garden-quote">"Love grows where kindness is planted."</p>
+      <div class="garden-flowers-shower" id="garden-shower-canvas-container">
+        <!-- Floating particles and mini blooming flowers will populate here dynamically -->
+      </div>
+      <p class="garden-subtext">You've unlocked a secret corner filled with blooming love, created just for you.</p>
+    </div>
+  </div>
+
+  <!-- Detailed Note Modal for Flowers -->
+  <div class="note-modal-overlay" id="note-modal">
+    <div class="note-card card">
+      <button class="close-modal-btn" id="close-modal-btn" aria-label="Close">✕</button>
+      <div class="note-paper">
+        <span class="note-flower-icon">🌸</span>
+        <p class="note-text" id="note-text-content">Here the heart writes its words...</p>
+        <span class="note-signature">My love for you, always ❤️</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detailed Love Letter Overlay Modal -->
+  <div class="letter-modal-overlay" id="letter-modal">
+    <div class="letter-opened-card card">
+      <button class="close-letter-modal-btn" id="close-letter-modal-btn" aria-label="Close">✕</button>
+      <div class="letter-content-paper">
+        <div class="letter-header">To My Princess, Batoul 🌸</div>
+        <p class="letter-text-content" id="letter-modal-content">Letter content...</p>
+        <div class="letter-footer">
+          <p>With all my heart,</p>
+          <p class="signature">Yours Forever ❤️</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page Loader / Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="loader-content">
+      <span class="loader-flower">🌸</span>
+      <h2 class="loader-title">Batoul</h2>
+      <p class="loader-subtitle">Preparing the blooming story...</p>
+    </div>
+  </div>
+
+  <!-- JavaScript Main App -->
+  <script src="app.js"></script>
+</body>
+</html>
